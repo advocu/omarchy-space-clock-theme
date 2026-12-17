@@ -1,0 +1,39 @@
+# Space Clock: full dark. Pure black, neutral smoked-glass charcoal steps,
+# silver and white. No blue tint, no gold, no glow.
+
+mode = "dark"
+
+accent = "#d9d9d9"
+selection = "#2c2c30"
+muted = "#8a8a8a"
+
+splash_background = "#000000"
+splash_foreground = "#e8e8e8"
+splash_accent = "#d9d9d9"
+splash_error = "#cf9595"
+
+background = "#000000"
+dark_background = "#08080a"
+darker_background = "#000000"
+lighter_background = "#101013"
+
+foreground = "#e4e4e4"
+dark_foreground = "#6a6a6a"
+light_foreground = "#c0c0c0"
+bright_foreground = "#ffffff"
+
+red = "#cf9595"
+yellow = "#d3c49e"
+orange = "#cbaa95"
+green = "#a9c2a4"
+cyan = "#9fbfbd"
+blue = "#a3b3cc"
+magenta = "#b8a8c6"
+brown = "#a08a7c"
+
+bright_red = "#dba8a8"
+bright_yellow = "#dfd2b2"
+bright_green = "#bcd0b8"
+bright_cyan = "#b4cecc"
+bright_blue = "#b6c3d8"
+bright_magenta = "#c8bad4"

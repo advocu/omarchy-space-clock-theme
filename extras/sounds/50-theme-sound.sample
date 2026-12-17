@@ -1,0 +1,34 @@
+#!/bin/bash
+# theme-set.d sound hook template (OPTIONAL, never auto-installed, OFF by default).
+#
+# Plays one short sound from the current theme's extras/sounds/ after a theme change.
+# Omarchy calls theme-set hooks with the theme slug in $1.
+#
+# Install only if the user wants it (with the user's yes):
+#   mkdir -p ~/.config/omarchy/hooks/theme-set.d
+#   cp 50-theme-sound.sample ~/.config/omarchy/hooks/theme-set.d/50-theme-sound
+#   chmod +x ~/.config/omarchy/hooks/theme-set.d/50-theme-sound
+#   touch ~/.config/omarchy/theme-sounds-on        # opt in; remove to turn off
+#
+# Mute / turn off (any one is enough):
+#   rm ~/.config/omarchy/theme-sounds-on            # opt-in flag gone = silent
+#   touch ~/.config/omarchy/theme-sounds-muted      # mute flag file
+#   OMARCHY_THEME_SOUNDS=off                        # environment variable
+
+THEME_NAME="$1"
+CONFIG="${XDG_CONFIG_HOME:-$HOME/.config}/omarchy"
+
+# Off by default: needs the opt-in flag.
+[[ -f $CONFIG/theme-sounds-on ]] || exit 0
+# Mute flag file or env var.
+[[ -f $CONFIG/theme-sounds-muted ]] && exit 0
+[[ ${OMARCHY_THEME_SOUNDS:-} == off ]] && exit 0
+
+[[ -n $THEME_NAME && $THEME_NAME != */* ]] || exit 0
+SOUND="$CONFIG/themes/$THEME_NAME/extras/sounds/theme-set.wav"
+[[ -f $SOUND ]] || exit 0
+
+if command -v pw-play >/dev/null 2>&1; then
+  pw-play "$SOUND" >/dev/null 2>&1 &
+fi
+exit 0
