@@ -19,7 +19,7 @@ Once the theme is listed in the Omarchy theme marketplace, you can also install 
 | File | What it is |
 | --- | --- |
 | `colors.toml` | the palette (`mode = "dark"`) |
-| `backgrounds/` | 5 clean static wallpapers, each 3840x2160, with no added text. `1-goods-south.jpg` is the default |
+| `backgrounds/` | 5 static 3840x2160 wallpapers, each with a subtle bottom-left NASA/ESA image label (no clock or date). `1-goods-south.jpg` is the default |
 | `preview.png` | 1920x1080 screenshot of the theme in use |
 | `CREDITS.md` | sources and licences for the wallpapers |
 | `LICENSE` | MIT, for the theme files (see Licences below for the images) |
@@ -36,7 +36,7 @@ Once the theme is listed in the Omarchy theme marketplace, you can also install 
 
 ## About the wallpapers
 
-All five pictures are real telescope observations, not artwork, shown clean with no added text. The descriptions below are taken from each official source page.
+All five pictures are real telescope observations, not artwork, each with a subtle bottom-left label naming the telescope and field. The descriptions below are taken from each official source page.
 
 ### 1 · GOODS South field (Hubble), the default
 

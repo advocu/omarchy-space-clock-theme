@@ -1,6 +1,6 @@
 # Credits: space-clock
 
-Space Clock is a static Omarchy theme. It ships 5 clean 4K NASA/ESA deep-space wallpapers and two optional, off-by-default CC0 sounds. All shipped media are listed below with source URL, author, licence and date.
+Space Clock is a static Omarchy theme. It ships 5 labelled 4K NASA/ESA deep-space wallpapers and two optional, off-by-default CC0 sounds. All shipped media are listed below with source URL, author, licence and date.
 
 ## Wallpapers
 
@@ -8,7 +8,7 @@ All five are **real telescope observations**, not simulations or artist's concep
 - ESA/Hubble and ESA/Webb images are released under the Creative Commons Attribution 4.0 International licence (https://esahubble.org/copyright and https://esawebb.org/copyright). The full credit line must be shown, readable and unaltered.
 - NASA's Images and Media Usage Guidelines (https://www.nasa.gov/nasa-brand-center/images-and-media/) say NASA content is generally not subject to copyright in the United States; NASA should be acknowledged as the source, and use must not imply NASA endorsement.
 - Credit lines below are copied exactly from each image page.
-- Edits: cropped to 16:9 and scaled to 3840x2160 (GOODS-North was upscaled from a 3486x1961 crop with Lanczos resampling plus a light unsharp mask). No text is drawn on them.
+- Edits: cropped to 16:9 and scaled to 3840x2160 (GOODS-North was upscaled from a 3486x1961 crop with Lanczos resampling plus a light unsharp mask). Each carries a subtle bottom-left label naming its telescope and field (for example "Hubble · GOODS-South Deep Field"), with no clock or date.
 
 | File | Picture | Telescope | Source page | Credit line (exact) | Licence | Date |
 | --- | --- | --- | --- | --- | --- | --- |
